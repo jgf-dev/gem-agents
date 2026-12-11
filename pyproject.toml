@@ -1,0 +1,20 @@
+[project]
+name = "gem-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "jgeofil", email = "jeremy.geo@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=3.9.0",
+]
+
+[project.scripts]
+gem-agents = "gem_agents:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
